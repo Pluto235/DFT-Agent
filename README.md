@@ -1,5 +1,8 @@
 # DFT-Agent Bench
 
+> [!IMPORTANT]
+> DFT-Agent Bench has moved to [warpdrive-intelligence/DFT-Agent](https://github.com/warpdrive-intelligence/DFT-Agent). Please use the new repository for the latest code, issues, and pull requests.
+
 DFT-Agent Bench evaluates how well an agent can carry out Quantum ESPRESSO workflows. You can bring your own solver and use the same tasks, scoring rules and execution checks as the reference agents. [Read the paper on arXiv](https://arxiv.org/abs/2611.10629).
 
 | Module | Role |
